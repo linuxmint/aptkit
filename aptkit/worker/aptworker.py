@@ -301,13 +301,15 @@ class AptWorker(BaseWorker):
                  install, reinstall, remove, purge, upgrade, downgrade)
         with self._cache.actiongroup():
             resolver = apt.cache.ProblemResolver(self._cache)
-            self._mark_packages_for_installation(install, resolver)
-            self._mark_packages_for_installation(reinstall, resolver,
+            marked = []
+            self._mark_packages_for_installation(install, resolver, marked)
+            self._mark_packages_for_installation(reinstall, resolver, marked,
                                                  reinstall=True)
             self._mark_packages_for_removal(remove, resolver)
             self._mark_packages_for_removal(purge, resolver, purge=True)
-            self._mark_packages_for_upgrade(upgrade, resolver)
-            self._mark_packages_for_downgrade(downgrade, resolver)
+            self._mark_packages_for_upgrade(upgrade, resolver, marked)
+            self._mark_packages_for_downgrade(downgrade, resolver, marked)
+            self._mark_dependencies(marked)
             self._resolve_depends(trans, resolver)
         self._check_obsoleted_dependencies(trans, resolver)
         if not simulate:
@@ -385,7 +387,7 @@ class AptWorker(BaseWorker):
                     unauthenticated.append(pkg.name)
         return unauthenticated
 
-    def _mark_packages_for_installation(self, packages, resolver,
+    def _mark_packages_for_installation(self, packages, resolver, marked,
                                         reinstall=False):
         """Mark packages for installation."""
         for pkg_name, pkg_ver, pkg_rel in [self._split_package_id(pkg)
@@ -432,22 +434,35 @@ class AptWorker(BaseWorker):
             elif pkg_rel:
                 self._set_candidate_release(pkg, pkg_rel)
 
-            self._mark_install(pkg, resolver, from_user)
+            self._mark_install(pkg, resolver, marked, from_user)
 
     @staticmethod
-    def _mark_install(pkg, resolver, from_user):
-        """Mark pkg for installation the way apt-get does: mark and protect
-        it first, then let MarkInstall pull in its dependencies and
-        Recommends. The internal resolver only fixes broken dependencies and
-        never adds Recommends, while the 3.0 solver ignores auto_inst and
-        handles both in resolve(). Protecting first keeps the package marked
-        if MarkInstall finds a dependency it cannot satisfy, so the resolver
-        reports the failure instead of silently dropping the request.
+    def _mark_install(pkg, resolver, marked, from_user):
+        """Mark and protect pkg for installation. Its dependencies are
+        marked by _mark_dependencies() once every requested package has been
+        marked, as apt-get does.
         """
         pkg.mark_install(False, False, from_user)
         resolver.clear(pkg)
         resolver.protect(pkg)
-        pkg.mark_install(False, True, from_user)
+        marked.append(pkg)
+
+    @staticmethod
+    def _mark_dependencies(marked):
+        """Let MarkInstall pull in the dependencies and Recommends of the
+        marked packages. The internal resolver only fixes broken dependencies
+        and never adds Recommends, while the 3.0 solver ignores auto_inst and
+        handles both in resolve(). The packages are already protected, so one
+        with a dependency MarkInstall cannot satisfy stays marked and the
+        resolver reports the failure. Doing this after all of them are marked
+        keeps a requested package from being pulled in as an automatic
+        dependency of another one, and lets dependencies be satisfied by the
+        requested versions.
+        """
+        for pkg in marked:
+            auto = pkg.is_auto_installed
+            pkg.mark_install(False, True, not auto)
+            pkg.mark_auto(auto)
 
     def enable_distro_comp(self, trans, component):
         """Enable given component in the sources list.
@@ -759,7 +774,7 @@ class AptWorker(BaseWorker):
                     names.add(pkg.get_fullname(True))
         return names
 
-    def _mark_packages_for_downgrade(self, packages, resolver):
+    def _mark_packages_for_downgrade(self, packages, resolver, marked):
         """Mark packages for downgrade."""
         for pkg_name, pkg_ver, pkg_rel in [self._split_package_id(pkg)
                                            for pkg in packages]:
@@ -803,10 +818,10 @@ class AptWorker(BaseWorker):
                                           "downgrade %s to"),
                                         pkg_name)
 
-            self._mark_install(pkg, resolver, True)
+            self._mark_install(pkg, resolver, marked, True)
             pkg.mark_auto(auto)
 
-    def _mark_packages_for_upgrade(self, packages, resolver):
+    def _mark_packages_for_upgrade(self, packages, resolver, marked):
         """Mark packages for upgrade."""
         for pkg_name, pkg_ver, pkg_rel in [self._split_package_id(pkg)
                                            for pkg in packages]:
@@ -847,7 +862,7 @@ class AptWorker(BaseWorker):
             elif pkg_rel:
                 self._set_candidate_release(pkg, pkg_rel)
 
-            self._mark_install(pkg, resolver, True)
+            self._mark_install(pkg, resolver, marked, True)
             pkg.mark_auto(auto)
 
     @staticmethod
