@@ -5,7 +5,6 @@ gi.require_version('Gtk', '3.0')
 gi.require_version('XApp', '1.0')
 from gi.repository import Gtk, XApp
 
-import apt
 import aptkit.client
 import aptkit.enums
 import aptkit.errors
@@ -42,30 +41,6 @@ class SimpleAPTClient(object):
         client.install_file(path, force=True, wait=False, reply_handler=self._simulate_trans, error_handler=self._on_error)
 
     def install_packages(self, packages, use_apt_resolver=True):
-        if use_apt_resolver:
-            # Resolve client-side and pass the extra packages to the daemon.
-            cache = apt.Cache()
-            try:
-                for name in packages:
-                    try:
-                        pkg = cache[name]
-                    except KeyError:
-                        print(f"Package {name} not found in the cache!")
-                        continue
-                    pkg.mark_install()
-            except SystemError as e:
-                # Leave it to the daemon, which resolves all the packages at
-                # once and reports why if it fails too.
-                print(f"Client-side dependency resolution failed: {e}")
-            else:
-                changes = cache.get_changes()
-                for pkg in changes:
-                    if pkg.marked_install and pkg.name not in packages:
-                        # see aptworker.py: _mark_packages_for_installation() - #auto suffix
-                        # marks this extra package as auto-installed even though we've explicitly
-                        # added it here.
-                        packages.append(pkg.name + "#auto")
-
         client = aptkit.client.AptClient()
         client.install_packages(packages, reply_handler=self._simulate_trans, error_handler=self._on_error)
 
