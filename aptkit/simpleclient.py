@@ -101,7 +101,10 @@ class SimpleAPTClient(object):
         # authorization is denied) the daemon also finishes the transaction
         # with EXIT_FAILED, and _on_error has already reported that.
         transaction.connect("progress-changed", self._on_progress)
-        transaction.connect("finished", self._on_finish)
+        if transaction.exit == aptkit.enums.EXIT_UNFINISHED:
+            transaction.connect("finished", self._on_finish)
+        else:
+            self._on_finish(transaction, transaction.exit)
 
     def _simulate_trans(self, trans):
         trans.simulate(reply_handler=lambda: self._confirm_deps(trans), error_handler=self._on_error)
