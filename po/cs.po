@@ -8,14 +8,14 @@ msgstr ""
 "Project-Id-Version: aptkit\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-09 09:28+0000\n"
-"PO-Revision-Date: 2026-11-09 18:28+0000\n"
+"PO-Revision-Date: 2026-12-10 18:40+0000\n"
 "Last-Translator: Marek Hladík <mhladik@seznam.cz>\n"
 "Language-Team: Czech <cs@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2026-11-24 12:02+0000\n"
-"X-Generator: Launchpad (build 012091084314157d19ae714f55ef4c582ff0feb5)\n"
+"X-Launchpad-Export-Date: 2026-12-14 12:49+0000\n"
+"X-Generator: Launchpad (build f0ec40ff678377d166ab3b4f3cbe1631738a6d91)\n"
 "Language: cs\n"
 
 #: data/org.aptkit.policy.in:12
@@ -876,27 +876,27 @@ msgstr "Podívejte se prosím do seznam změn níže."
 
 #: aptkit/gtk3widgets.py:901
 msgid "Additional software has to be installed"
-msgstr "Dodatečný software musí být nainstalován"
+msgstr "Je třeba nainstalovat dodatečný software"
 
 #: aptkit/gtk3widgets.py:903
 msgid "Additional software has to be re-installed"
-msgstr "Dodatečný software musí být přeinstalován"
+msgstr "Je třeba přeinstalovat dodatečný software"
 
 #: aptkit/gtk3widgets.py:905
 msgid "Additional software has to be removed"
-msgstr "Dodatečný software musí být odstraněn"
+msgstr "Je třeba odstranit dodatečný software"
 
 #: aptkit/gtk3widgets.py:907
 msgid "Additional software has to be purged"
-msgstr "Dodatečný software musí být vyčištěn"
+msgstr "Je třeba vyčistit dodatečný software"
 
 #: aptkit/gtk3widgets.py:909
 msgid "Additional software has to be upgraded"
-msgstr "Dodatečný software musí přejít na vyšší verzi"
+msgstr "Je třeba přejít na novější verzi dodatečného softwaru"
 
 #: aptkit/gtk3widgets.py:911
 msgid "Additional software has to be downgraded"
-msgstr "Dodatečný software musí přejít na nižší verzi"
+msgstr "Je třeba přejít na starší verzi dodatečného softwaru"
 
 #: aptkit/gtk3widgets.py:913
 msgid "Updates will be skipped"

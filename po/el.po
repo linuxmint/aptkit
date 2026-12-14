@@ -8,19 +8,19 @@ msgstr ""
 "Project-Id-Version: aptkit\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-09 09:28+0000\n"
-"PO-Revision-Date: 2026-11-12 10:54+0000\n"
+"PO-Revision-Date: 2026-12-11 12:52+0000\n"
 "Last-Translator: Dimitris Spentzos <Unknown>\n"
 "Language-Team: Greek <team@gnome.gr>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Launchpad-Export-Date: 2026-11-24 12:02+0000\n"
-"X-Generator: Launchpad (build 012091084314157d19ae714f55ef4c582ff0feb5)\n"
+"X-Launchpad-Export-Date: 2026-12-14 12:49+0000\n"
+"X-Generator: Launchpad (build f0ec40ff678377d166ab3b4f3cbe1631738a6d91)\n"
 "Language: el\n"
 
 #: data/org.aptkit.policy.in:12
 msgid "List keys of trusted vendors"
-msgstr "Κατάλογος κλειδιών έμπιστων προμηθευτών"
+msgstr "Παράθεση κλειδιών έμπιστων προμηθευτών"
 
 #: data/org.aptkit.policy.in:13
 msgid "To view the list of trusted keys, you need to authenticate."
@@ -70,16 +70,16 @@ msgstr "Ενημέρωση πληροφοριών πακέτων"
 #: data/org.aptkit.policy.in:63
 msgid "To update the software catalog, you need to authenticate."
 msgstr ""
-"Για να ενημερωθεί ο κατάλογος λογισμικού, πρέπει να γίνει ταυτοποίηση."
+"Για να ενημερώσετε τον κατάλογο λογισμικού, πρέπει να κάνετε ταυτοποίηση."
 
 #: data/org.aptkit.policy.in:72
 msgid "Install or remove packages"
-msgstr "Εγκαταστήστε ή αφαιρέστε πακέτα"
+msgstr "Εγκατάσταση ή αφαίρεση πακέτων"
 
 #: data/org.aptkit.policy.in:73
 msgid "To install or remove software, you need to authenticate."
 msgstr ""
-"Για να εγκαταστήσετε ή να αφαιρέσετε λογισμικό, πρέπει να γίνει ταυτοποίηση."
+"Για να εγκαταστήσετε ή να αφαιρέσετε λογισμικό, πρέπει να κάνετε ταυτοποίηση."
 
 #. This priviledge will be requested when installing a package
 #. from a high trusted repository that can be explicitely whitelisted.
@@ -93,12 +93,12 @@ msgstr ""
 #: data/org.aptkit.policy.in:92
 msgid "Install software from a high-trust whitelisted repository."
 msgstr ""
-"Εγκατάσταση λογισμικού από ένα αποθετήριο που βρίσκεται σε λίστα υψηλής "
+"Εγκατάσταση λογισμικού από ένα αποθετήριο που βρίσκεται στη λίστα υψηλής "
 "εμπιστοσύνης."
 
 #: data/org.aptkit.policy.in:93
 msgid "To install software, you need to authenticate."
-msgstr "Για την εγκατάσταση λογισμικού, θα πρέπει να γίνει ταυτοποίηση."
+msgstr "Για να εγκαταστήσετε λογισμικό, πρέπει να κάνετε ταυτοποίηση."
 
 #. This privilege allows to call AddRepository, UpdateCache(Partially)
 #. and InstallPackages in a row and only authenticating once.
@@ -107,12 +107,12 @@ msgstr "Για την εγκατάσταση λογισμικού, θα πρέπ
 #. the aptkit methods.
 #: data/org.aptkit.policy.in:107
 msgid "Add a new repository and install packages from it"
-msgstr "Προσθέστε ένα καινούργιο αποθετήριο και εγκαταστήστε πακέτα από αυτό"
+msgstr "Προσθήκη νέου αποθετηρίου και εγκατάσταση πακέτων από αυτό"
 
 #: data/org.aptkit.policy.in:108
 msgid "To install software from a new source, you need to authenticate."
 msgstr ""
-"Για να εγκαταστήσετε λογισμικό από μια καινούργια πηγή, πρέπει να κάνετε "
+"Για να εγκαταστήσετε λογισμικό από μια νέα πηγή, πρέπει να κάνετε "
 "ταυτοποίηση."
 
 #. This privilege allows to call AddRepository, UpdateCache(Partially)
@@ -127,8 +127,8 @@ msgstr ""
 msgid ""
 "Add a new repository of purchased software and install packages from it"
 msgstr ""
-"Προσθέστε ένα καινούργιο αποθετήριο αγορασμένου λογισμικού και εγκατάσταση "
-"πακέτων από αυτό"
+"Προσθήκη νέου αποθετηρίου αγορασμένου λογισμικού και εγκατάσταση πακέτων από "
+"αυτό"
 
 #: data/org.aptkit.policy.in:126
 msgid "To install purchased software, you need to authenticate."
@@ -142,7 +142,7 @@ msgstr "Αναβάθμιση πακέτων"
 #: data/org.aptkit.policy.in:136
 msgid "To install updated software, you need to authenticate."
 msgstr ""
-"Για να εγκαταστήσετε το ενημερωμένο λογισμικό, πρέπει να κάνετε ταυτοποίηση."
+"Για να εγκαταστήσετε ενημερωμένο λογισμικό, πρέπει να κάνετε ταυτοποίηση."
 
 #: data/org.aptkit.policy.in:145
 msgid "Cancel the task of another user"
@@ -151,27 +151,27 @@ msgstr "Ακύρωση της εργασίας άλλου χρήστη"
 #: data/org.aptkit.policy.in:146
 msgid "To cancel someone else's software changes, you need to authenticate."
 msgstr ""
-"Για να καταργήσετε τις αλλαγές λογισμικού κάποιου άλλου, πρέπει να γίνει "
+"Για να ακυρώσετε τις αλλαγές λογισμικού κάποιου άλλου, πρέπει να κάνετε "
 "ταυτοποίηση."
 
 #: data/org.aptkit.policy.in:155
 msgid "Set a proxy for software downloads"
-msgstr "Ρύθμιση εξυπηρετητή proxy για μεταφορτώσεις λογισμικού"
+msgstr "Ρύθμιση διακομιστή μεσολάβησης για λήψεις λογισμικού"
 
 #: data/org.aptkit.policy.in:156
 msgid ""
 "To use a proxy server for downloading software, you need to authenticate."
 msgstr ""
-"Για να χρησιμοποιήσετε εξυπηρετητή proxy για μεταφορτώσεις λογισμικού, "
-"χρειάζεται ταυτοποίηση."
+"Για να χρησιμοποιήσετε έναν διακομιστή μεσολάβησης για τη λήψη λογισμικού, "
+"πρέπει να κάνετε ταυτοποίηση."
 
 #: aptkit/core.py:2030
 msgid "Do not shutdown the daemon because of inactivity"
-msgstr "Μην τερματίσετε τον δαίμονα λόγω αδράνειας"
+msgstr "Να μην τερματίζεται η διεργασία παρασκηνίου λόγω αδράνειας"
 
 #: aptkit/core.py:2035
 msgid "Do not load any plugins"
-msgstr "Να μη γίνει φόρτωση κανενός πρόσθετου"
+msgstr "Να μην γίνει φόρτωση κανενός πρόσθετου"
 
 #: aptkit/core.py:2039
 msgid "Show internal processing information"
@@ -179,36 +179,38 @@ msgstr "Εμφάνιση εσωτερικών πληροφοριών επεξε�
 
 #: aptkit/core.py:2044
 msgid "Quit and replace an already running daemon"
-msgstr "Τερματισμός και αντικατάσταση ήδη ενεργού δαίμονα"
+msgstr "Τερματισμός και αντικατάσταση ήδη ενεργής διεργασίας παρασκηνίου"
 
 #: aptkit/core.py:2049
 msgid "Listen on the DBus session bus (Only required for testing"
-msgstr "Παρακολούθηση του DBus session bus (Απαιτείται μόνο για δοκιμές)"
+msgstr ""
+"Παρακολούθηση του δίαυλου συνεδρίας DBus (απαιτείται μόνο για δοκιμές)"
 
 #: aptkit/core.py:2053
 msgid "Perform operations in the given chroot"
-msgstr "Εκτέλεση λειτουργιών στο δεδομένο chroot"
+msgstr "Εκτέλεση εργασιών στο δεδομένο chroot"
 
 #: aptkit/core.py:2058
 msgid "Store profile stats in the specified file"
-msgstr "Αποθήκευση στατιστικών προφίλ στο προσδιορισμένο αρχείο"
+msgstr "Αποθήκευση στατιστικών προφίλ στο καθορισμένο αρχείο"
 
 #: aptkit/core.py:2063
 msgid "Do not make any changes to the system (Only of use to developers)"
 msgstr ""
-"Να μην γίνουν αλλαγές στο σύστημα (Χρήσιμο μόνο για τους προγραμματιστές)"
+"Να μην πραγματοποιηθούν αλλαγές στο σύστημα (χρήσιμο μόνο για "
+"προγραμματιστές)"
 
 #: aptkit/enums.py:311
 msgid "Installed file"
-msgstr "Εγκατεστημένο αρχείο"
+msgstr "Έγινε εγκατάσταση του αρχείου"
 
 #: aptkit/enums.py:312
 msgid "Installed packages"
-msgstr "Εγκατεστημένα πακέτα"
+msgstr "Έγινε εγκατάσταση πακέτων"
 
 #: aptkit/enums.py:313
 msgid "Updated cache"
-msgstr "H cache ενημερώθηκε"
+msgstr "Έγινε ενημέρωση της προσωρινής μνήμης"
 
 #: aptkit/enums.py:314
 msgid "Search done"
@@ -216,43 +218,43 @@ msgstr "Η αναζήτηση ολοκληρώθηκε"
 
 #: aptkit/enums.py:315
 msgid "Removed packages"
-msgstr "Πακέτα που αφαιρέθηκαν"
+msgstr "Έγινε αφαίρεση πακέτων"
 
 #: aptkit/enums.py:316
 msgid "Updated packages"
-msgstr "Πακέτα που ενημερώθηκαν"
+msgstr "Έγινε ενημέρωση πακέτων"
 
 #: aptkit/enums.py:317
 msgid "Upgraded system"
-msgstr "Το σύστημα αναβαθμίστηκε"
+msgstr "Έγινε αναβάθμιση του συστήματος"
 
 #: aptkit/enums.py:318
 msgid "Applied changes"
-msgstr "Οι αλλαγές πραγματοποιήθηκαν"
+msgstr "Έγινε εφαρμογή των αλλαγών"
 
 #: aptkit/enums.py:319
 msgid "Repaired incomplete installation"
-msgstr "Η μη-ολοκληρωμένη εγκατάσταση διορθώθηκε"
+msgstr "Έγινε επιδιόρθωση της ατελούς εγκατάστασης"
 
 #: aptkit/enums.py:320
 msgid "Repaired broken dependencies"
-msgstr "Οι μη-επιλυμένες εξαρτήσεις διορθώθηκαν"
+msgstr "Έγινε επιδιόρθωση κατεστραμμένων εξαρτήσεων"
 
 #: aptkit/enums.py:321
 msgid "Added software source"
-msgstr "Προστέθηκε πηγή λογισμικού"
+msgstr "Έγινε προσθήκη πηγής λογισμικού"
 
 #: aptkit/enums.py:322
 msgid "Enabled component of the distribution"
-msgstr "Ενεργοποιήθηκε συστατικό της διανομής"
+msgstr "Έγινε ενεργοποίηση συστατικού της διανομής"
 
 #: aptkit/enums.py:323
 msgid "Removed downloaded package files"
-msgstr "Αφαιρέθηκαν τα ληφθέντα πακέτα αρχείων"
+msgstr "Έγινε αφαίρεση ληφθέντων αρχείων πακέτων"
 
 #: aptkit/enums.py:324
 msgid "Reconfigured installed packages"
-msgstr "Επανρυθμισμένα εγκατεστημένα πακέτα"
+msgstr "Έγινε επαναδιαμόρφωση εγκατεστημένων πακέτων"
 
 #: aptkit/enums.py:328
 msgid "Successful"
@@ -288,7 +290,7 @@ msgstr "Ενημέρωση πακέτων"
 
 #: aptkit/enums.py:338
 msgid "Upgrading system"
-msgstr "Αναβάθμιση του συστήματος"
+msgstr "Αναβάθμιση συστήματος"
 
 #: aptkit/enums.py:339 aptkit/enums.py:488
 msgid "Applying changes"
@@ -296,11 +298,11 @@ msgstr "Εφαρμογή αλλαγών"
 
 #: aptkit/enums.py:340
 msgid "Repairing incomplete installation"
-msgstr "Διόρθωση μη-ολοκληρωμένης εγκατάστασης"
+msgstr "Επιδιόρθωση ατελούς εγκατάστασης"
 
 #: aptkit/enums.py:341
 msgid "Repairing installed software"
-msgstr "Επισκευάζεται το εγκατεστημένο λογισμικό"
+msgstr "Επιδιόρθωση εγκατεστημένου λογισμικού"
 
 #: aptkit/enums.py:342
 msgid "Adding software source"
@@ -312,63 +314,63 @@ msgstr "Ενεργοποίηση συστατικού της διανομής"
 
 #: aptkit/enums.py:344
 msgid "Removing downloaded package files"
-msgstr "Αφαίρεση αρχείων λήψης πακέτων"
+msgstr "Αφαίρεση ληφθέντων αρχείων πακέτων"
 
 #: aptkit/enums.py:345
 msgid "Reconfiguring installed packages"
-msgstr "Επανρύθμιση εγκατεστημένων πακέτων"
+msgstr "Επαναδιαμόρφωση εγκατεστημένων πακέτων"
 
 #: aptkit/enums.py:346 aptkit/enums.py:477
 msgid "Searching"
-msgstr "Γίνεται αναζήτηση"
+msgstr "Αναζήτηση"
 
 #: aptkit/enums.py:350
 msgid "Installation of the package file failed"
-msgstr "Η εγκατάσταση του πακέτου απέτυχε"
+msgstr "Αποτυχία εγκατάστασης του αρχείου πακέτου"
 
 #: aptkit/enums.py:351
 msgid "Installation of software failed"
-msgstr "Η εγκατάσταση του λογισμικού απέτυχε"
+msgstr "Αποτυχία εγκατάστασης λογισμικού"
 
 #: aptkit/enums.py:352
 msgid "Refreshing the software list failed"
-msgstr "Η ανανέωση της λίστας λογισμικού απέτυχε"
+msgstr "Αποτυχία ανανέωσης λίστας λογισμικού"
 
 #: aptkit/enums.py:353
 msgid "Removing software failed"
-msgstr "Η αφαίρεση λογισμικού απέτυχε"
+msgstr "Αποτυχία αφαίρεσης λογισμικού"
 
 #: aptkit/enums.py:354
 msgid "Updating software failed"
-msgstr "Η ενημέρωση λογισμικού απέτυχε"
+msgstr "Αποτυχία ενημέρωσης λογισμικού"
 
 #: aptkit/enums.py:355
 msgid "Upgrading the system failed"
-msgstr "Η αναβάθμιση του συστήματος απέτυχε"
+msgstr "Αποτυχία αναβάθμισης του συστήματος"
 
 #: aptkit/enums.py:356
 msgid "Applying software changes failed"
-msgstr "Η εφαρμογή των αλλαγών λογισμικού απέτυχε"
+msgstr "Αποτυχία εφαρμογής αλλαγών λογισμικού"
 
 #: aptkit/enums.py:357
 msgid "Repairing incomplete installation failed"
-msgstr "Η διόρθωση της μη-ολοκληρωμένης εγκατάστασης απέτυχε"
+msgstr "Αποτυχία επιδιόρθωσης ατελούς εγκατάστασης"
 
 #: aptkit/enums.py:359
 msgid "Repairing broken dependencies failed"
-msgstr "Η διόρθωση των μη-επιλυμένων εξαρτήσεων απέτυχε"
+msgstr "Αποτυχία επιδιόρθωσης κατεστραμμένων εξαρτήσεων"
 
 #: aptkit/enums.py:360
 msgid "Adding software source failed"
-msgstr "Η προσθήκη πηγής λογισμικού απέτυχε"
+msgstr "Αποτυχία προσθήκης πηγής λογισμικού"
 
 #: aptkit/enums.py:361
 msgid "Enabling component of the distribution failed"
-msgstr "Η ενεργοποίηση συστατικού της διανομής απέτυχε"
+msgstr "Αποτυχία ενεργοποίησης συστατικού της διανομής"
 
 #: aptkit/enums.py:363 aptkit/enums.py:364
 msgid "Removing downloaded package files failed"
-msgstr "Αποτυχία αφαίρεσης αρχείων λήψης πακέτων"
+msgstr "Αποτυχία αφαίρεσης ληφθέντων αρχείων πακέτων"
 
 #: aptkit/enums.py:365
 msgid "Search failed"
@@ -376,7 +378,7 @@ msgstr "Αποτυχία αναζήτησης"
 
 #: aptkit/enums.py:366
 msgid "Adding license key"
-msgstr "Προσθήκη άδειας χρήσης"
+msgstr "Προσθήκη κλειδιού άδειας χρήσης"
 
 #: aptkit/enums.py:370
 msgid "Check your Internet connection."
@@ -385,7 +387,8 @@ msgstr "Ελέγξτε τη σύνδεσή σας με το διαδίκτυο."
 #: aptkit/enums.py:371
 msgid "See the error details below for more information."
 msgstr ""
-"Δείτε τις λεπτομέρειες σφάλματος παρακάτω για περισσότερες πληροφορίες."
+"Ανατρέξτε στις λεπτομέρειες του σφάλματος παρακάτω για περισσότερες "
+"πληροφορίες."
 
 #: aptkit/enums.py:372
 msgid ""
@@ -393,34 +396,34 @@ msgid ""
 "they are a common source of problems.\n"
 "Furthermore run the following command in a Terminal: apt-get install -f"
 msgstr ""
-"Ελέγξτε αν χρησιμοποιείτε αποθετήρια τρίτων. Αν χρησιμοποιείτε, "
-"απενεργοποιήστε τα, αφού είναι συχνά πηγή προβλημάτων.\n"
-"Επιπλέον εκτελέστε την ακόλουθη εντολή σε ένα Τερματικό: apt-get install -f"
+"Ελέγξτε αν χρησιμοποιείτε αποθετήρια τρίτων. Εάν ναι, απενεργοποιήστε τα, "
+"καθώς αποτελούν συχνά πηγή προβλημάτων.\n"
+"Επιπλέον, εκτελέστε την εξής εντολή σε ένα τερματικό: apt-get install -f"
 
 #: aptkit/enums.py:377
 msgid ""
 "Check if you are currently running another software management tool, e.g. "
 "Synaptic or aptitude. Only one tool is allowed to make changes at a time."
 msgstr ""
-"Ελέγξτε εάν λειτουργεί αυτήν την στιγμή και κάποια άλλη εφαρμογή διαχείρισης "
-"λογισμικού, π.χ. Synaptic ή aptitude. Μόνο μία εφαρμογή επιτρέπεται να κάνει "
-"αλλαγές κάθε φορά."
+"Ελέγξτε αν εκτελείται αυτήν τη στιγμή κάποιο άλλο εργαλείο διαχείρισης "
+"λογισμικού, π.χ. το Synaptic ή το aptitude. Μόνο μία εφαρμογή επιτρέπεται να "
+"κάνει αλλαγές κάθε φορά."
 
 #: aptkit/enums.py:380
 msgid ""
 "This is a serious problem. Try again later. If this problem appears again, "
 "please report an error to the developers."
 msgstr ""
-"Αυτό είναι ένα σοβαρό πρόβλημα. Δοκιμάστε ξανά αργότερα. Αν το πρόβλημα αυτό "
-"εμφανιστεί ξανά, παρακαλώ αναφέρατε το σφάλμα στους προγραμματιστές."
+"Αυτό είναι ένα σοβαρό πρόβλημα. Δοκιμάστε ξανά αργότερα. Εάν το πρόβλημα "
+"προκύψει ξανά, αναφέρετε το σφάλμα στους προγραμματιστές."
 
 #: aptkit/enums.py:383
 msgid ""
 "Check the spelling of the package name, and that the appropriate repository "
 "is enabled."
 msgstr ""
-"Ελέγξτε την ορθογραφία του ονόματος του πακέτου, και ότι το κατάλληλο "
-"αποθετήριο είναι ενεργοποιημένο."
+"Ελέγξτε την ορθογραφία του ονόματος του πακέτου και βεβαιωθείτε ότι είναι "
+"ενεργοποιημένο το κατάλληλο αποθετήριο."
 
 #: aptkit/enums.py:385
 msgid "There isn't any need for an update."
@@ -428,26 +431,26 @@ msgstr "Δεν χρειάζεται να γίνει ενημέρωση."
 
 #: aptkit/enums.py:386
 msgid "There isn't any need for an installation"
-msgstr "Δενχρειάζεται  να γίνει εγκατάσταση"
+msgstr "Δεν χρειάζεται να γίνει εγκατάσταση."
 
 #: aptkit/enums.py:388
 msgid "There isn't any need for a removal."
-msgstr "Δεν χρειάζεται να γίνει αφαίρεση"
+msgstr "Δεν χρειάζεται να γίνει αφαίρεση."
 
 #: aptkit/enums.py:389
 msgid ""
 "You requested to remove a package which is an essential part of your system."
 msgstr ""
-"Ζητήσατε να αφαιρέσετε ένα πακέτο που είναι απαραίτητο μέρος του συστήματός "
-"σας."
+"Ζητήσατε να αφαιρέσετε ένα πακέτο που είναι απαραίτητο συστατικό του "
+"συστήματός σας."
 
 #: aptkit/enums.py:392
 msgid ""
 "The connection to the daemon was lost. Most likely the background daemon "
 "crashed."
 msgstr ""
-"Η σύνδεση με την υπηρεσία χάθηκε. Πιθανότατα η υπηρεσία παρασκηνίου να "
-"σταμάτησε να λειτουργεί."
+"Χάθηκε η σύνδεση με τη διεργασία παρασκηνίου. Πιθανότατα η υπηρεσία "
+"παρασκηνίου κατέρρευσε."
 
 #: aptkit/enums.py:394
 msgid "The installation or removal of a software package failed."
@@ -463,9 +466,9 @@ msgid ""
 "you to install/remove software and to perform other package management "
 "related tasks."
 msgstr ""
-"Φαίνεται να υπάρχει ένα προγραμματιστικό σφάλμα στο aptkit, δηλ. το "
+"Φαίνεται ότι υπάρχει ένα προγραμματιστικό σφάλμα στο aptkit, δηλαδή στο "
 "λογισμικό που επιτρέπει την εγκατάσταση/αφαίρεση και την εκτέλεση άλλων "
-"πράξεων διαχείρισης πακέτων"
+"εργασιών διαχείρισης πακέτων."
 
 #: aptkit/enums.py:401
 msgid ""
@@ -474,10 +477,10 @@ msgid ""
 "between software packages which are not allowed to be installed at the same "
 "time."
 msgstr ""
-"Αυτό το σφάλμα μπορεί να προκλήθηκε από αναγκαία πρόσθετα πακέτα λογισμικού "
-"που είτε λείπουν είτε δεν μπορούν να εγκατασταθούν. Επιπλέον μπορεί να "
-"υπάρχει σύγκρουση ανάμεσα σε πακέτα που δεν επιτρέπεται να εγκατασταθούν "
-"ταυτόχρονα."
+"Αυτό το σφάλμα ενδέχεται να έχει προκληθεί από την απουσία ή την αδυναμία "
+"εγκατάστασης αναγκαίων πακέτου επιπλέον λογισμικού. Επιπλέον, μπορεί να έχει "
+"προκύψει διένεξη ανάμεσα σε πακέτα που δεν επιτρέπεται να είναι "
+"εγκατεστημένα ταυτόχρονα."
 
 #: aptkit/enums.py:407
 msgid "This requires installing packages from unauthenticated sources."
@@ -489,9 +492,10 @@ msgid ""
 "software package or it was cancelled in an unfriendly way. You have to "
 "repair this before you can install or remove any further software."
 msgstr ""
-"Η εγκατάσταση μπορεί να απέτυχε λόγω κάποιου σφάλματος στο αντίστοιχο πακέτο "
-"λογισμικού ή ακυρώθηκε με λάθος τρόπο. Πρέπει να το διορθώσετε πριν να "
-"μπορέσετε να εγκαταστήσετε ή να αφαιρέσετε επιπλέον λογισμικό."
+"Η εγκατάσταση ενδέχεται να απέτυχε λόγω κάποιου σφάλματος στο αντίστοιχο "
+"πακέτο λογισμικού ή ακυρώθηκε με μη ομαλό τρόπο. Θα πρέπει να διορθώσετε "
+"αυτό το πρόβλημα πριν να μπορέσετε να εγκαταστήσετε ή να αφαιρέσετε επιπλέον "
+"λογισμικό."
 
 #: aptkit/enums.py:415
 msgid ""
@@ -518,25 +522,27 @@ msgid ""
 "is not valid or could not be installed correctly.\n"
 "See the details for more information."
 msgstr ""
-"Η λήψη κλειδιού άδειας χρήσης που απαιτείται για να τρέξει αυτό το κομμάτι "
-"του λογισμικού δεν είναι έγκυρη ή δεν μπορεί να εγκατασταθεί σωστά.\n"
-"Δείτε τις λεπτομέρειες για περισσότερες πληροφορίες."
+"Το ληφθέν κλειδί της άδειας χρήσης, που απαιτείται για την εκτέλεση αυτού "
+"του λογισμικού, δεν είναι έγκυρο ή ενδέχεται να\n"
+"μην έχει εγκατασταθεί σωστά. Ανατρέξτε στις λεπτομέρειες για περισσότερες "
+"πληροφορίες."
 
 #: aptkit/enums.py:431
 msgid "All available upgrades have already been installed."
-msgstr "Όλα τα διαθέσιμα πακέτα αναβάθμισης έχουν ήδη εγκατασταθεί."
+msgstr "Όλες οι διαθέσιμες αναβαθμίσεις έχουν ήδη εγκατασταθεί."
 
 #: aptkit/enums.py:433
 msgid ""
 "The license key which allows you to use this piece of software could not be "
 "downloaded. Please check your network connection."
 msgstr ""
-"Το κλειδί άδειας χρήσης η οποία σάς επιτρέπει να χρησιμοποιήσετε αυτό το "
-"πακέτο λογισμικού δεν μπορεί να ληφθεί. Ελέγξτε τη σύνδεση του δικτύου σας."
+"Δεν ήταν δυνατή η λήψη του κλειδιού της άδειας χρήσης που σας επιτρέπει να "
+"χρησιμοποιήσετε αυτό το λογισμικό. Ελέγξτε τη σύνδεση του δικτύου σας."
 
 #: aptkit/enums.py:437
 msgid "You don't have the required privileges to perform this action."
-msgstr "Δεν έχετε τα απαιτούμενα προνόμια να εκτελέσετε αυτή την ενέργεια."
+msgstr ""
+"Δεν διαθέτετε τα απαιτούμενα δικαιώματα για να εκτελέσετε αυτήν την ενέργεια."
 
 #: aptkit/enums.py:439
 msgid ""
@@ -545,34 +551,35 @@ msgid ""
 "haven't seen a password dialog: your desktop environment doesn't provide a "
 "PolicyKit session agent."
 msgstr ""
-"Είτε δώσατε λάθος κωδικό ή ακυρώσατε την πιστοποίηση\n"
-"Επιπλέον θα μπορούσε επίσης να υπάρχει κάποιος τεχνικός λόγος για αυτό το "
-"σφάλμα αν δεν είδατε κάποιο διάλογο κωδικού: το περιβάλλον εργασίας σας δεν "
-"παρέχει κάποιον διαχειριστή συνεδρίας PolicyKit."
+"Είτε πληκτρολογήσατε εσφαλμένο κωδικό πρόσβασης είτε ακυρώσατε τη διαδικασία "
+"ταυτοποίησης.\n"
+"Ενδέχεται επίσης να υπάρχει ένας τεχνικός λόγος για αυτό το σφάλμα αν δεν "
+"είδατε κάποιο παράθυρο διαλόγου για την εισαγωγή του κωδικού πρόσβασης: το "
+"περιβάλλον επιφάνειας εργασίας σας δεν παρέχει πράκτορα συνεδρίας PolicyKit."
 
 #: aptkit/enums.py:447
 msgid "Failed to download package files"
-msgstr "Η λήψη των αρχείων των πακέτων απέτυχε"
+msgstr "Αποτυχία λήψης αρχείων πακέτων"
 
 #: aptkit/enums.py:448
 msgid "Failed to download repository information"
-msgstr "Αποτυχία λήψης πληροφοριών αποθετηρίου."
+msgstr "Αποτυχία λήψης πληροφοριών αποθετηρίου"
 
 #: aptkit/enums.py:450
 msgid "Package dependencies cannot be resolved"
-msgstr "Η εξαρτήσεις του πακέτου δεν είναι δυνατόν να επιλυθούν."
+msgstr "Δεν ήταν δυνατή η επίλυση των εξαρτήσεων του πακέτου"
 
 #: aptkit/enums.py:451
 msgid "The package system is broken"
-msgstr "Το σύστημα πακέτων είναι φθαρμένο."
+msgstr "Το σύστημα πακέτων έχει καταστραφεί"
 
 #: aptkit/enums.py:452
 msgid "Failed to lock the package manager"
-msgstr "Το κλείδωμα της διαχείρισης πακέτων απέτυχε"
+msgstr "Αποτυχία κλειδώματος διαχειριστή πακέτων"
 
 #: aptkit/enums.py:453
 msgid "Failed to load the package list"
-msgstr "Η φόρτωση της λίστας πακέτων απέτυχε"
+msgstr "Αποτυχία φόρτωσης λίστας πακέτων"
 
 #: aptkit/enums.py:454
 msgid "Package does not exist"
@@ -596,15 +603,15 @@ msgstr "Αποτυχία αφαίρεσης απαραίτητου πακέτο�
 
 #: aptkit/enums.py:460
 msgid "Task cannot be monitored or controlled"
-msgstr "Η εργασία δεν μπορεί να παρακολουθηθεί ή να ελεγχθεί"
+msgstr "Δεν είναι δυνατή η παρακολούθηση ή ο έλεγχος της εργασίας"
 
 #: aptkit/enums.py:461
 msgid "Package operation failed"
-msgstr "Η λειτουργία πακέτου απέτυχε"
+msgstr "Αποτυχία εργασίας πακέτου"
 
 #: aptkit/enums.py:462
 msgid "Requires installation of untrusted packages"
-msgstr "Απαιτεί την εγκατάσταση μη-έμπιστων πακέτων"
+msgstr "Απαιτεί την εγκατάσταση μη έμπιστων πακέτων"
 
 #: aptkit/enums.py:464
 msgid "Previous installation hasn't been completed"
@@ -616,7 +623,7 @@ msgstr "Το πακέτο είναι κακής ποιότητας"
 
 #: aptkit/enums.py:466
 msgid "Package file could not be opened"
-msgstr "Το αρχείο του πακέτο δεν μπόρεσε να ανοιχτεί"
+msgstr "Δεν ήταν δυνατό το άνοιγμα του αρχείου του πακέτου"
 
 #: aptkit/enums.py:467
 msgid "Not supported feature"
@@ -636,19 +643,19 @@ msgstr "Το σύστημα είναι ήδη ενημερωμένο"
 
 #: aptkit/enums.py:471
 msgid "You could not be authorized"
-msgstr "Δε μπορέσατε να πιστοποιηθείτε"
+msgstr "Δεν ήταν δυνατή η ταυτοποίησή σας"
 
 #: aptkit/enums.py:472
 msgid "You are not allowed to perform this action"
-msgstr "Δεν επιτρέπεται να εκτελέσετε αυτή την ενέργεια"
+msgstr "Δεν επιτρέπεται να εκτελέσετε αυτήν την ενέργεια"
 
 #: aptkit/enums.py:473
 msgid "An unhandlable error occured"
-msgstr "Παρουσιάστηκε ανεπανόρθωτο σφάλμα"
+msgstr "Προέκυψε μη διαχειρίσιμο σφάλμα"
 
 #: aptkit/enums.py:476
 msgid "Waiting for service to start"
-msgstr "Αναμονή για να ξεκινήσει η υπηρεσία"
+msgstr "Αναμονή για την εκκίνηση της υπηρεσίας"
 
 #: aptkit/enums.py:478
 msgid "Waiting"
@@ -664,7 +671,7 @@ msgstr "Αναμονή για τον τερματισμό άλλων διαχε�
 
 #: aptkit/enums.py:481
 msgid "Waiting for configuration file prompt"
-msgstr "Αναμονή για την ζήτηση από το αρχείο ρυθμίσεων"
+msgstr "Αναμονή για την εντολή από το αρχείο διαμόρφωσης"
 
 #: aptkit/enums.py:483
 msgid "Running task"
@@ -676,7 +683,7 @@ msgstr "Λήψη"
 
 #: aptkit/enums.py:485
 msgid "Querying software sources"
-msgstr "Επερωτήσεις στις πηγές λογισμικού"
+msgstr "Αποστολή αιτήματος στις πηγές λογισμικού"
 
 #: aptkit/enums.py:486
 msgid "Cleaning up"
@@ -692,7 +699,7 @@ msgstr "Ολοκληρώθηκε"
 
 #: aptkit/enums.py:490
 msgid "Cancelling"
-msgstr "Έξοδος"
+msgstr "Ακύρωση"
 
 #: aptkit/enums.py:491
 msgid "Loading software list"
@@ -700,7 +707,7 @@ msgstr "Φόρτωση λίστας λογισμικού"
 
 #: aptkit/enums.py:492
 msgid "Waiting for authentication"
-msgstr "Αναμονή για πιστοποίηση"
+msgstr "Αναμονή για ταυτοποίηση"
 
 #. TRANSLATORS: %s is the name of a package
 #: aptkit/enums.py:496
@@ -712,31 +719,31 @@ msgstr "Εγκατάσταση του %s"
 #: aptkit/enums.py:498
 #, python-format
 msgid "Configuring %s"
-msgstr "Ρύθμιση %s"
+msgstr "Διαμόρφωση του %s"
 
 #. TRANSLATORS: %s is the name of a package
 #: aptkit/enums.py:500
 #, python-format
 msgid "Removing %s"
-msgstr "Αφαίρεση %s"
+msgstr "Αφαίρεση του %s"
 
 #. TRANSLATORS: %s is the name of a package
 #: aptkit/enums.py:502
 #, python-format
 msgid "Completely removing %s"
-msgstr "Πλήρη διαγραφή του %s"
+msgstr "Πλήρης αφαίρεση του %s"
 
 #. TRANSLATORS: %s is the name of a package
 #: aptkit/enums.py:504
 #, python-format
 msgid "Noting disappearance of %s"
-msgstr "Σημειώνεται η εξαφάνιση του %s"
+msgstr "Σημείωση εξαφάνισης του %s"
 
 #. TRANSLATORS: %s is the name of a package
 #: aptkit/enums.py:506
 #, python-format
 msgid "Running post-installation trigger %s"
-msgstr "Εκτελείται το σενάριο εντολών %s για την ολοκλήρωση της εγκατάστασης"
+msgstr "Εκτέλεση του εναύσματος μετά την εγκατάσταση του %s"
 
 #. TRANSLATORS: %s is the name of a package
 #: aptkit/enums.py:508
@@ -748,31 +755,31 @@ msgstr "Αναβάθμιση του %s"
 #: aptkit/enums.py:510
 #, python-format
 msgid "Unpacking %s"
-msgstr "Εξαγωγή αρχείων από το %s"
+msgstr "Αποσυμπίεση του %s"
 
 #. TRANSLATORS: %s is the name of a package
 #: aptkit/enums.py:512
 #, python-format
 msgid "Preparing installation of %s"
-msgstr "Προετοιμασία για εγκατάσταση του %s"
+msgstr "Προετοιμασία εγκατάστασης του %s"
 
 #. TRANSLATORS: %s is the name of a package
 #: aptkit/enums.py:514
 #, python-format
 msgid "Preparing configuration of %s"
-msgstr "Προετοιμασία για τη ρύθμιση του %s"
+msgstr "Προετοιμασία διαμόρφωσης του %s"
 
 #. TRANSLATORS: %s is the name of a package
 #: aptkit/enums.py:516
 #, python-format
 msgid "Preparing removal of %s"
-msgstr "Προετοιμασία για την αφαίρεση του %s"
+msgstr "Προετοιμασία αφαίρεσης του %s"
 
 #. TRANSLATORS: %s is the name of a package
 #: aptkit/enums.py:518
 #, python-format
 msgid "Preparing complete removal of %s"
-msgstr "Προετοιμασία για την πλήρη αφαίρεση του %s"
+msgstr "Προετοιμασία πλήρους αφαίρεσης του %s"
 
 #. TRANSLATORS: %s is the name of a package
 #: aptkit/enums.py:520
@@ -784,13 +791,13 @@ msgstr "Έγινε εγκατάσταση του %s"
 #: aptkit/enums.py:522
 #, python-format
 msgid "Completely removed %s"
-msgstr "Ολοκληρωτική απομάκρυνση του %s"
+msgstr "Έγινε πλήρης αφαίρεση του %s"
 
 #. TRANSLATORS: %s is the name of a package
 #: aptkit/enums.py:524
 #, python-format
 msgid "Removed %s"
-msgstr "Έγινε η αφαίρεση του %s"
+msgstr "Έγινε αφαίρεση του %s"
 
 #: aptkit/enums.py:527
 msgid "Done"
@@ -798,11 +805,11 @@ msgstr "Ολοκληρώθηκε"
 
 #: aptkit/enums.py:528
 msgid "Authentication failed"
-msgstr "Αποτυχία πιστοποίησης"
+msgstr "Αποτυχία ταυτοποίησης"
 
 #: aptkit/enums.py:530
 msgid "Fetching"
-msgstr "Γίνεται λήψη"
+msgstr "Λήψη"
 
 #: aptkit/enums.py:531
 msgid "Idle"
@@ -815,17 +822,17 @@ msgstr "Το δίκτυο δεν είναι διαθέσιμο"
 #: aptkit/enums.py:652
 #, python-format
 msgid "Processing %s"
-msgstr "Γίνεται επεξεργασία του %s"
+msgstr "Επεξεργασία του %s"
 
 #: aptkit/gtk3widgets.py:231
 #, python-format
 msgid "Downloaded %sB of %sB at %sB/s"
-msgstr "Λήψη %sB από %sB στα %sB/s"
+msgstr "Λήψη %sB από %sB στα %sB/δ"
 
 #: aptkit/gtk3widgets.py:236 aptkit/gtk3widgets.py:446
 #, python-format
 msgid "Downloaded %sB of %sB"
-msgstr "Λήφθηκαν %sB από %sB"
+msgstr "Ελήφθησαν %sB από %sB"
 
 #: aptkit/gtk3widgets.py:248
 msgid "Details"
@@ -843,17 +850,17 @@ msgstr "%"
 #: aptkit/gtk3widgets.py:451
 #, python-format
 msgid "Downloaded %sB"
-msgstr "Μεταφορτώθηκαν %sB"
+msgstr "Ελήφθησαν %sB"
 
 #: aptkit/gtk3widgets.py:454
 msgid "Downloaded"
-msgstr "Ληφθέντα"
+msgstr "Έγινε λήψη"
 
 #. TRANSLATORS: %s represents the name of a CD or DVD
 #: aptkit/gtk3widgets.py:797
 #, python-format
 msgid "CD/DVD '%s' is required"
-msgstr "Απαιτείτε CD/DVD '%s'"
+msgstr "Απαιτείται το CD/DVD «%s»"
 
 #. TRANSLATORS: %s is the name of the CD/DVD drive
 #: aptkit/gtk3widgets.py:799
@@ -883,7 +890,7 @@ msgstr "Αφαίρεση"
 
 #: aptkit/gtk3widgets.py:879
 msgid "Purge"
-msgstr "Απομάκρυνση μαζί με τα αρχεία ρυθμίσεων"
+msgstr "Εκκαθάριση"
 
 #: aptkit/gtk3widgets.py:880
 msgid "Upgrade"
@@ -899,31 +906,31 @@ msgstr "Παράλειψη αναβάθμισης"
 
 #: aptkit/gtk3widgets.py:893
 msgid "Please take a look at the list of changes below."
-msgstr "Ρίξτε μια ματιά στη λίστα με τις αλλαγές παρακάτω."
+msgstr "Ρίξτε μια ματιά στην παρακάτω λίστα αλλαγών."
 
 #: aptkit/gtk3widgets.py:901
 msgid "Additional software has to be installed"
-msgstr "Πρέπει να εγκατασταθεί επιπλέον λογισμικό"
+msgstr "Πρέπει να γίνει εγκατάσταση πρόσθετου λογισμικού"
 
 #: aptkit/gtk3widgets.py:903
 msgid "Additional software has to be re-installed"
-msgstr "Πρέπει να επανεγκατασταθεί επιπλέον λογισμικό"
+msgstr "Πρέπει να γίνει επανεγκατάσταση πρόσθετου λογισμικού"
 
 #: aptkit/gtk3widgets.py:905
 msgid "Additional software has to be removed"
-msgstr "Πρέπει να αφαιρεθεί επιπλέον λογισμικό"
+msgstr "Πρέπει να γίνει αφαίρεση πρόσθετου λογισμικού"
 
 #: aptkit/gtk3widgets.py:907
 msgid "Additional software has to be purged"
-msgstr "Πρέπει να αφαιρεθεί επιπλέον λογισμικό με τις ρυθμίσεις του"
+msgstr "Πρέπει να γίνει εκκαθάριση πρόσθετου λογισμικού"
 
 #: aptkit/gtk3widgets.py:909
 msgid "Additional software has to be upgraded"
-msgstr "Πρέπει να αναβαθμιστεί επιπλέον λογισμικό"
+msgstr "Πρέπει να γίνει αναβάθμιση πρόσθετου λογισμικού"
 
 #: aptkit/gtk3widgets.py:911
 msgid "Additional software has to be downgraded"
-msgstr "Πρέπει να υποβαθμιστεί επιπλέον λογισμικό"
+msgstr "Πρέπει να γίνει υποβάθμιση πρόσθετου λογισμικού"
 
 #: aptkit/gtk3widgets.py:913
 msgid "Updates will be skipped"
@@ -936,7 +943,7 @@ msgstr "Απαιτούνται επιπλέον αλλαγές"
 #: aptkit/gtk3widgets.py:926
 #, python-format
 msgid "%sB will be downloaded in total."
-msgstr "Θα μεταφορτωθούν συνολικά %sB."
+msgstr "Θα γίνει λήψη %sB συνολικά."
 
 #: aptkit/gtk3widgets.py:930
 #, python-format
@@ -954,15 +961,15 @@ msgstr "Θα χρησιμοποιηθούν %sB επιπλέον χώρου στ
 msgid ""
 "Replace your changes in '%s' with a later version of the configuration file?"
 msgstr ""
-"Να αντικατασταθούν οι αλλαγές σας στο '%s' με μια νεότερη έκδοση του αρχείου "
-"ρυθμίσεων;"
+"Να αντικατασταθούν οι αλλαγές σας στο «%s» με μια νεότερη έκδοση του αρχείου "
+"διαμόρφωσης;"
 
 #: aptkit/gtk3widgets.py:995
 msgid ""
 "If you don't know why the file is there already, it is usually safe to "
 "replace it."
 msgstr ""
-"Αν δεν γνωρίζετε γιατί το αρχείο υπάρχει ήδη, είναι συνήθως ασφαλές να το "
+"Εάν δεν γνωρίζετε γιατί υπάρχει ήδη το αρχείο, είναι συνήθως ασφαλές να το "
 "αντικαταστήσετε."
 
 #: aptkit/gtk3widgets.py:1004
@@ -971,7 +978,7 @@ msgstr "_Αλλαγές"
 
 #: aptkit/gtk3widgets.py:1007
 msgid "_Keep"
-msgstr "Δι_ατήρηση"
+msgstr "_Διατήρηση"
 
 #: aptkit/gtk3widgets.py:1008
 msgid "_Replace"
@@ -979,25 +986,25 @@ msgstr "Α_ντικατάσταση"
 
 #: aptkit/gtk3widgets.py:1111
 msgid "_Details"
-msgstr "_Πληροφορίες"
+msgstr "_Λεπτομέρειες"
 
 #. TRANSLATORS: %s is the name of a package manager
 #: aptkit/lock.py:189
 #, python-format
 msgid "Waiting for %s to exit"
-msgstr "Αναμονή για την ολοκλήρωση του %s"
+msgstr "Αναμονή για έξοδο από το «%s»"
 
 #. TRANSLATORS: %s is a list of package names
 #: aptkit/progress.py:168
 #, python-format
 msgid "Downloading %s"
-msgstr "Λήψη %s"
+msgstr "Λήψη των %s"
 
 #. TRANSLATORS: the string is used as a fallback if we cannot
 #. get the URI of a local repository
 #: aptkit/progress.py:279 aptkit/progress.py:316
 msgid "local repository"
-msgstr "Τοπικό αποθετήριο"
+msgstr "τοπικό αποθετήριο"
 
 #. TRANSLATORS: %s is a list of repository names
 #: aptkit/progress.py:282
@@ -1021,110 +1028,110 @@ msgstr "Η περιγραφή του %s"
 #: aptkit/progress.py:326
 #, python-format
 msgid "Description signature of %s"
-msgstr "Υπογραφή περιγραφής του %s"
+msgstr "Η υπογραφή της περιγραφής του %s"
 
 #: aptkit/progress.py:331
 #, python-format
 msgid "Available packages from %s"
-msgstr "Διαθέσιμα πακέτα από %s"
+msgstr "Διαθέσιμα πακέτα από το %s"
 
 #: aptkit/progress.py:335
 #, python-format
 msgid "Available sources from %s"
-msgstr "Διαθέσιμες πηγές από %s"
+msgstr "Διαθέσιμες πηγές από το %s"
 
 #. TRANSLATORS: repo is the name of a repository
 #: aptkit/progress.py:338
 #, python-format
 msgid "Available translations from %s"
-msgstr "Διαθέσιμες μεταφράσεις από %s"
+msgstr "Διαθέσιμες μεταφράσεις από το %s"
 
 #: aptkit/progress.py:355
 #, python-format
 msgid "Translations for %s (%s) from %s"
-msgstr "Μεταφράσεις για %s (%s) από %s"
+msgstr "Μεταφράσεις για τα %s (%s) από το %s"
 
 #. TRANSLATORS: %s is the name of a language. The second one is
 #. the name of the repository
 #: aptkit/progress.py:359
 #, python-format
 msgid "Translations for %s from %s"
-msgstr "Μεταφράσεις για %s από %s"
+msgstr "Μεταφράσεις για τα %s από το %s"
 
 #. TRANSLATORS: %s is the code of a language, e.g. ru_RU.
 #. The second one is the name of the repository
 #: aptkit/progress.py:364
 #, python-format
 msgid "Translations (%s) from %s"
-msgstr "Μεταφράσεις (%s) από %s"
+msgstr "Μεταφράσεις (%s) από το %s"
 
 #: aptkit/worker/aptworker.py:399 aptkit/worker/aptworker.py:627
 #: aptkit/worker/aptworker.py:770 aptkit/worker/aptworker.py:817
 #, python-format
 msgid "Package %s isn't available"
-msgstr "Το πακέτο %s δεν είναι διαθέσιμο"
+msgstr "Το πακέτο «%s» δεν είναι διαθέσιμο"
 
 #: aptkit/worker/aptworker.py:404 aptkit/worker/aptworker.py:631
 #: aptkit/worker/aptworker.py:774 aptkit/worker/aptworker.py:821
 #, python-format
 msgid "Package %s isn't installed"
-msgstr "Το πακέτο %s δεν είναι εγκατεστημένο"
+msgstr "Το πακέτο «%s» δεν είναι εγκατεστημένο"
 
 #: aptkit/worker/aptworker.py:408
 #, python-format
 msgid "The version %s of %s isn't installed"
-msgstr "Η έκδοση %s του/της %s δεν είναι εγκατεστημένη"
+msgstr "Η έκδοση %s του «%s» δεν είναι εγκατεστημένη"
 
 #: aptkit/worker/aptworker.py:423
 #, python-format
 msgid "Package %s is already installed"
-msgstr "Το πακέτο %s είναι ήδη εγκατεστημένο"
+msgstr "Το πακέτο «%s» είναι ήδη εγκατεστημένο"
 
 #: aptkit/worker/aptworker.py:430 aptkit/worker/aptworker.py:844
 #, python-format
 msgid "The version %s of %s isn't available."
-msgstr "Η έκδοση %s του %s δεν είναι διαθέσιμη."
+msgstr "Η έκδοση %s του «%s» δεν είναι διαθέσιμη."
 
 #: aptkit/worker/aptworker.py:635
 #, python-format
 msgid "Package %s cannot be removed."
-msgstr "Το πακέτο %s δεν μπορεί να αφαιρεθεί."
+msgstr "Δεν είναι δυνατή η αφαίρεση του πακέτου «%s»."
 
 #: aptkit/worker/aptworker.py:639
 #, python-format
 msgid "The version %s of %s is not installed"
-msgstr "Η έκδοση %s του/της %s δεν είναι εγκατεστημένη"
+msgstr "Η έκδοση %s του «%s» δεν είναι εγκατεστημένη"
 
 #: aptkit/worker/aptworker.py:784
 #, python-format
 msgid "The former version %s of %s is already installed"
-msgstr "Η προηγούμενη έκδοση%s του/της  %s είναι ήδη εγκατεστημένη"
+msgstr "Η προηγούμενη έκδοση %s του «%s» είναι ήδη εγκατεστημένη"
 
 #: aptkit/worker/aptworker.py:791 aptkit/worker/aptworker.py:837
 #, python-format
 msgid "The version %s of %s is already installed"
-msgstr "Η έκδοση %s  του/της  %s είναι ήδη εγκατεστημένη"
+msgstr "Η έκδοση %s του «%s» είναι ήδη εγκατεστημένη"
 
 #: aptkit/worker/aptworker.py:798
 #, python-format
 msgid "The version %s of %s isn't available"
-msgstr "Η έκδοση %s του/της %s δεν είναι διαθέσιμη"
+msgstr "Η έκδοση %s του «%s» δεν είναι διαθέσιμη"
 
 #: aptkit/worker/aptworker.py:802
 #, python-format
 msgid "You need to specify a version to downgrade %s to"
 msgstr ""
-"Πρέπει να προσδιορίστε μια έκδοση υπαναχώρισης (downgrade) του/της %s"
+"Πρέπει να καθορίσετε μια έκδοση στην οποία θα γίνει υποβάθμιση του «%s»"
 
 #: aptkit/worker/aptworker.py:830
 #, python-format
 msgid "The later version %s of %s is already installed"
-msgstr "Η μεταγενέστερη έκδοση του/της %s of %s είναι ήδη εγκατεστημένη"
+msgstr "Η μεταγενέστερη έκδοση %s του «%s» είναι ήδη εγκατεστημένη"
 
 #: aptkit/worker/aptworker.py:864
 #, python-format
 msgid "The package %s isn't available in the %s release."
-msgstr "Το πακέτο %s δεν είναι διαθέσιμο στην έκδοση %s."
+msgstr "Το πακέτο «%s» δεν είναι διαθέσιμο στην έκδοση %s."
 
 #: aptkit/worker/aptworker.py:921
 msgid "Unknown repository update error"
@@ -1133,14 +1140,14 @@ msgstr "Σφάλμα ενημέρωσης άγνωστου αποθετηρίο�
 #: aptkit/worker/aptworker.py:1058
 #, python-format
 msgid "Package %s cannot be removed"
-msgstr "Το πακέτο %s δεν μπορεί να αφαιρεθεί"
+msgstr "Δεν είναι δυνατή η αφαίρεση του πακέτου «%s»"
 
 #: aptkit/worker/aptworker.py:1160
 msgid ""
 "The package doesn't provide a valid Installed-Size control field. See Debian "
 "Policy 5.6.20."
 msgstr ""
-"Το πακέτο δεν παρέχει ένα έγκυρο πεδίο ελέγχου Installed-Size. Δείτε την "
+"Το πακέτο δεν παρέχει έγκυρο πεδίο ελέγχου Installed-Size. Δείτε την "
 "Πολιτική του Debian 5.6.20."
 
 #: aptkit/worker/aptworker.py:1299
@@ -1150,17 +1157,17 @@ msgstr "Το κλειδί της άδειας χρήσης είναι κενό"
 #: aptkit/worker/aptworker.py:1315
 msgid "The license key is not allowed to contain executable code."
 msgstr ""
-"Το κλειδί άδειας χρήσης δεν επιτρέπεται να περιέχει εκτελέσιμο κώδικα."
+"Το κλειδί της άδειας χρήσης δεν επιτρέπεται να περιέχει εκτελέσιμο κώδικα."
 
 #: aptkit/worker/aptworker.py:1324
 #, python-format
 msgid "The license key path %s is invalid"
-msgstr "Η διαδρομή του κλειδιού άδειας χρήσης  %s δεν είναι έγκυρη"
+msgstr "Η διαδρομή «%s» του κλειδιού της άδειας χρήσης δεν είναι έγκυρη"
 
 #: aptkit/worker/aptworker.py:1328
 #, python-format
 msgid "The license key already exists: %s"
-msgstr "Το κλειδί άδειας χρήσης υπάρχει ήδη: %s"
+msgstr "Το κλειδί της άδειας χρήσης υπάρχει ήδη: %s"
 
 #: aptkit/worker/aptworker.py:1333
 #, python-format
@@ -1169,7 +1176,7 @@ msgid ""
 "links. The path %s maps to %s"
 msgstr ""
 "Η τοποθεσία του  κλειδιού της άδειας χρήσης δεν είναι ασφαλής, διότι "
-"περιέχει συμβολικούς συνδέσμους. Η διαδρομή %s δείχνει στο %s"
+"περιέχει συμβολικούς συνδέσμους. Η διαδρομή «%s» δείχνει στο «%s»"
 
 #: aptkit/worker/aptworker.py:1341
 #, python-format
@@ -1205,10 +1212,10 @@ msgstr "αλλά δεν πρόκειται να εγκατασταθεί"
 #: aptkit/worker/aptworker.py:1460
 #, python-format
 msgid "but %s is installed"
-msgstr "αλλά το %s είναι εγκατεστημένο"
+msgstr "αλλά είναι εγκατεστημένη η έκδοση %s"
 
 #. TRANSLATORS: %s is a version number
 #: aptkit/worker/aptworker.py:1464
 #, python-format
 msgid "but %s is to be installed"
-msgstr "αλλά το %s πρόκειται να εγκατασταθεί"
+msgstr "αλλά πρόκειται να εγκατασταθεί η έκδοση %s"
