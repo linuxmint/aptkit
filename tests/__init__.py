@@ -1,0 +1,1 @@
+"""Aptkit tests."""

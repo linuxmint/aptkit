@@ -635,7 +635,7 @@ class AptProgressDialog(Gtk.Dialog):
                 if self.debconf:
                     yield self._transaction.set_debconf_frontend("gnome")
                 yield self._transaction.run()
-            self.show_all()
+            self._show_if_unfinished()
         except Exception as error:
             if error_handler:
                 error_handler(error)
@@ -644,6 +644,10 @@ class AptProgressDialog(Gtk.Dialog):
         else:
             if reply_handler:
                 reply_handler()
+
+    def _show_if_unfinished(self):
+        if self._transaction.exit == EXIT_UNFINISHED:
+            self.show_all()
 
     def _on_role_changed(self, transaction, role_enum):
         """Show the role of the transaction in the dialog interface"""
