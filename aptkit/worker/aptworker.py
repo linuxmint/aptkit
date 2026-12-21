@@ -418,8 +418,7 @@ class AptWorker(BaseWorker):
                     pkg_ver and pkg_ver == pkg.installed.version and
                     # Optionally compare the origin if specified
                     (not pkg_rel or
-                     pkg_rel in [origin.archive for
-                                 origin in pkg.installed.origins])):
+                     self._is_from_release(pkg.installed, pkg_rel))):
                         raise TransactionFailed(
                             ERROR_PACKAGE_ALREADY_INSTALLED,
                             _("Package %s is already installed"), pkg_name)
@@ -866,13 +865,19 @@ class AptWorker(BaseWorker):
             pkg.mark_auto(auto)
 
     @staticmethod
+    def _is_from_release(version, release):
+        """Return whether the version comes from the release, given by its
+        archive (suite) or codename as apt-get accepts either."""
+        return any(release in (origin.archive, origin.codename)
+                   for origin in version.origins)
+
+    @staticmethod
     def _set_candidate_release(pkg, release):
         """Set the candidate of a package to the one from the given release."""
         # FIXME: Should be moved to python-apt
         # Check if the package is provided in the release
         for version in pkg.versions:
-            if [origin for origin in version.origins
-                    if origin.archive == release]:
+            if AptWorker._is_from_release(version, release):
                 break
         else:
             raise TransactionFailed(ERROR_NO_PACKAGE,
