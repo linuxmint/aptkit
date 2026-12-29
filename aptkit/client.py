@@ -895,15 +895,10 @@ class AptTransaction(GObject.Object):
         else:
             _reply_handler = None
 
-        pk_socket = "/run/user/%d/pk-debconf-socket" % os.getuid()
-        if os.path.exists(pk_socket):
-            self._proxy.Set("org.aptkit.transaction", "DebconfSocket",
-                pk_socket,
-                dbus_interface=dbus.PROPERTIES_IFACE,
-                reply_handler=_reply_handler,
-                error_handler=error_handler)
-            return
-
+        # Do not reuse PackageKit's pk-debconf-socket here. That socket is
+        # socket-activated and normally always present, even when no
+        # PackageKit frontend is running to display the questions. Always use
+        # our own proxy so the client application can show its own dialogs.
         self._debconf_helper = debconf.DebconfProxy(frontend)
         self._proxy.Set("org.aptkit.transaction", "DebconfSocket",
                         self._debconf_helper.socket_path,
